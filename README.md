@@ -1,8 +1,6 @@
-# 🛡️ File Suspiciousness & Threat Intel Analyzer
+# File Suspiciousness & Threat Intel Analyzer
 
 Check files and links before you open them. Local heuristics plus VirusTotal intelligence, combined into one clear risk report.
-
-![Python](https://img.shields.io/badge/Python-3.9+-blue) ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688) ![VirusTotal](https://img.shields.io/badge/VirusTotal-API%20v3-394EFF)
 
 ## Screenshots
 
@@ -94,9 +92,3 @@ The free public API allows 4 requests per minute and 500 per day, and is not for
 ├── requirements.txt
 └── .env.example
 ```
-
-## Privacy and limitations
-- Files uploaded to VirusTotal can be accessed by its partners. Never upload private documents.
-- A clean report does not guarantee that a file is safe.
-- This is a local tool. Add authentication and per-user rate limiting before exposing it to the internet.
-- Never commit your `.env` file.
