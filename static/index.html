@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threat Intel Analyzer</title>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Unbounded:wght@600&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet"></head><body>
+<main>
+<h1>Check it before you open it</h1>
+<p class="lead">File Suspiciousness &amp; Threat Intel Analyzer checks files and links locally and with VirusTotal.</p>
+<section class="panel">
+  <form id="fileForm">
+    <label class="drop" id="drop"><input type="file" id="file" required><span id="fname">Drop a file here or click to choose (up to 32 MB)</span></label>
+    <label class="check"><input type="checkbox" id="upload"> Upload to VirusTotal if the file is unknown (not for private documents)</label>
+    <button>Scan file</button>
+  </form>
+  <form id="urlForm">
+    <input id="url" placeholder="https://example.com" required aria-label="Link">
+    <button>Scan link</button>
+  </form>
+</section>
+<p id="status" role="status"></p>
+<section id="report" hidden></section>
+</main><script src="app.js"></script></body></html>
